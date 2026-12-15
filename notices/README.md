@@ -2,6 +2,15 @@
 
 See the project [license](../LICENSE) and the individual libraries’ notices for licensing terms. The installer links compiled code from the FruitBasket SDK and the PS5 media libraries. The separate FruitBasket host and your Plex server are required at run time.
 
+## Source credits
+
+[Nick’s Works (@hadobedo)](https://github.com/hadobedo) wrote the original networking and cover-art code in [FruityFish, now FruityMusic](https://github.com/hadobedo/FruityMusic). Netsix carries these adaptations forward from Plex Video under the [GNU GPL](../LICENSE).
+
+- [net/net.c](../net/net.c) and [net/net.h](../net/net.h) derive from the FruitBasket HTTP client, adapted for FruityFish and carried forward through [Plexify](https://github.com/Bentley734/Plexify). See the original [implementation](https://github.com/hadobedo/FruityMusic/blob/6d6d48d7ba7c96fd8b6bf7dd3d0db2249dd330ec/src/net/net.c) and [header](https://github.com/hadobedo/FruityMusic/blob/6d6d48d7ba7c96fd8b6bf7dd3d0db2249dd330ec/src/net/net.h).
+- [frame.c](../frame.c) adapts the BC7 encoder from [FruityFish’s cover.c](https://github.com/hadobedo/FruityMusic/blob/6d6d48d7ba7c96fd8b6bf7dd3d0db2249dd330ec/src/radio/cover.c) and [Digamma](https://github.com/Bentley734/Digamma). Copyright © 2026 hadobedo. GPL-3.0-or-later.
+
+## Build dependencies
+
 | Component | Use and source |
 | --- | --- |
 | [FruitBasket 0.2.9](https://github.com/hadobedo/FruitBasket/tree/v0.2.9) | Phone client, layout tools and installer by hadobedo. [SDK license](FruitBasket/LICENSE) |

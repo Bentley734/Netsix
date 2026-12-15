@@ -77,4 +77,10 @@ The installer is written to `build/install-netsix.elf`. Local checks use simulat
 
 ## Credits
 
-Netsix builds on the earlier Plex Video player, [FruitBasket](https://github.com/hadobedo/FruitBasket) by hadobedo and [FFmpeg](https://ffmpeg.org/). See [LICENSE](LICENSE) and the [dependency notices](notices/README.md).
+Netsix builds on Plex Video. Thanks to [Nick’s Works (@hadobedo)](https://github.com/hadobedo) and contributors for [FruitBasket](https://github.com/hadobedo/FruitBasket) and [FruityFish, now FruityMusic](https://github.com/hadobedo/FruityMusic).
+
+- Netsix’s HTTP client comes from FruitBasket’s networking code, adapted for FruityFish and carried over through [Plexify](https://github.com/Bentley734/Plexify).
+- The BC7 video frame encoder adapts the [FruityFish cover-art encoder](https://github.com/hadobedo/FruityMusic/blob/6d6d48d7ba7c96fd8b6bf7dd3d0db2249dd330ec/src/radio/cover.c) and [Digamma](https://github.com/Bentley734/Digamma).
+- [FFmpeg](https://ffmpeg.org/) handles media decoding and conversion.
+
+See [LICENSE](LICENSE) and the [dependency notices](notices/README.md).
