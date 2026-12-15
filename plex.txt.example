@@ -1,0 +1,4 @@
+# Copy as /data/fruitbasket/apps/plexvideo/plex.txt only if needed.
+# If using Sixify's connection, leave this example uninstalled.
+url=http://192.168.1.10:32400
+token=
